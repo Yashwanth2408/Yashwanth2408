@@ -4,6 +4,7 @@ Development notes, research, and planning entries.
 
 ## Log
 
+- [2026-12-12] noted insights from reading about attention mechanisms in LLMs
 - [2026-11-25] noted personal productivity systems that worked well this week
 - [2026-11-25] noted personal productivity systems that worked well this week
 - [2026-11-24] planned writing a blog post on workflow automation patterns
